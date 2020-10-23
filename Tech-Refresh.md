@@ -12,7 +12,7 @@ So far i have been refreshing these topics:
 <br>
 (The "vooropleiding" column isn't a column i want to clean up. I used this column as an exercise to see if i could use filter and map.)
 
-### Using filter and map:
+## Using filter and map:
 
 ### A function that pushes the answers for the survey to an array wich is saved to a variable.
 
