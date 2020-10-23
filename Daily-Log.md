@@ -37,3 +37,9 @@
 - Verder met CodeCamp.
 - Finish CodeCamp.
 - Clean up Wiki.
+
+## 23-10-2020
+
+###
+- Cleaned up my Wiki. Added a Home, Debrief and JS refresh page.
+- Learned how to use Markdown
