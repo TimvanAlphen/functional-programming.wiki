@@ -1,35 +1,39 @@
-# Blok Tech Wiki Tim van Alphen
+# Blok Tech Daily Log Tim van Alphen
 
 ## 19-10-2020 Kickoff
 
 ### 
-- Codecamp cursus, Basis javascript
-- Eerste blik op de Datasets
+- Volkskrant Lecture about the assignment.
+- Codecamp, Basics javascript
+- First look at dataset.
 
 ## 20-10-2020
 
 ###
-- Verder met Codecamp cursus, Basis javascript & Basis Data Structures
+- Lecture: Deliverables
+- Lecture: Recap clock-tech
+- Lecture: Using the terminal
+- Codecamp, Basics javascript & Basics Data Structures
 
 ## 21-10-2020
 
 ###
-- Inladen Surveydata gelukt (uit JS bestand).
-- Extra uitleg van Danny over Gitbook pushen en gebruik van de Terminal.
-<br>Wat wil ik verder doen:
-- Verder gaan met opschonen van een rij van data.
-- Afmaken Codecamp.
-- Github Guide.
+- Load Surveydata (from JS file).
+- Extra info about using the terminal and using Gitbook from Danny.
+<br><br> What I need to do:
+- Starting with the cleaning a row of data.
+- Finish CodeCamp.
+- Fix GitHub and use GitHub Guide.
 
 ## 22-10-2020
 
 ###
-- Met behulp van de lecture van gister een function aangemaakt die de vooropleidingen uit de survey haalt.
-- Met behulp van Fun Fun Function een filter-function geschreven de MVO's Havo's of VWO's uit de vooropleidingen haalt.
-- Met behulp van Fun Fun Function een map-function geschreven die achter alle Havo's een emoji plaatst.
-- Verder gegaan met CodeCamp.
-<br>Wat wil ik verder gaan doen.
-- Kijken of ik daadwerkelijk een rij kan opschonen.
+- With help from Yesterdays lecture I made a function that takes the "vooropleidingen" from the surveydata and puts it in an array.
+- With help from Fun Fun Function I wrote a filter-function that takes the MBO,s HAVO's or VWO,s out of the "vooropleidingen".
+- With help from Fun Fun Function I wrote a map-function that puts an "=)" behind the MBO's, HAVO's or VWO's.
+- Continued CodeCamp.
+<br><br>What I need to do:
+- Starting with the cleaning a row of data.
 - Verder met CodeCamp.
-- Mooimaken van de Wiki.
--Github Guide.
+- Finish CodeCamp.
+- Clean up Wiki.
