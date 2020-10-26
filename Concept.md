@@ -2,7 +2,7 @@
 
 * How do costs, accesability and special parking days (like sundays) change from a company owned parking spot to a township owned parking spot?
 
-##Possible datasets to use:
+## Possible datasets to use:
 * https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIALE-DAG/hpi4-mynq
 * https://opendata.rdw.nl/Parkeren/Aangesloten-NPR-Gemeenten-Gehandicaptenparkeerkaar/hn7m-6795
 * https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7
