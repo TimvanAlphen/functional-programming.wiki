@@ -43,3 +43,13 @@
 ###
 - Cleaned up my Wiki. Added a Home, Debrief and JS refresh page.
 - Learned how to use Markdown
+
+## 26-10-2020
+
+###
+- Lecture about api's and async
+- Used RDW to get insights on possible datasets to use in case
+- Did a brainstormngsession to get new ideas for case.
+- Came up with research question for case.
+- Used map and filter to clean up row of data.
+- Continued Codecamp.
